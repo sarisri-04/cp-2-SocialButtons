@@ -1,0 +1,78 @@
+/* Write your code here. */
+.app-container {
+  background-color: #ffffff;
+}
+.bg-image {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/social-buttons-bg.png');
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.content {
+  text-align: center;
+}
+.heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 70px;
+  margin-bottom: 20px;
+}
+
+.buttons-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 15px;
+}
+@media screen and (max-width: 767px) {
+  .bg-image {
+    width: 50vw;
+  }
+  .buttons-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .heading {
+    font-size: 40px;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .buttons-container {
+    flex-direction: row;
+    gap: 20px;
+  }
+  .heading {
+    font-size: 60px;
+  }
+}
+
+.button {
+  border-radius: 5px;
+  text-align: center;
+  font-family: 'Bree Serif';
+  padding: 20px 20px;
+  border: none;
+  cursor: pointer;
+}
+@media screen and (max-width: 767px) {
+  .button {
+    width: 80px;
+    padding: 10px;
+    text-align: center;
+  }
+}
+.yellow-button {
+  background-color: #eab308;
+  color: #ffffff;
+}
+.white-button {
+  background-color: #ffffff;
+  color: #323f4b;
+}
+.blue-button {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
